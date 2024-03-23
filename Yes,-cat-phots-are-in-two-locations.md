@@ -6,4 +6,4 @@
 
 *Maintaining a consistent user experience is crucial, and finding the correct image count for uploading is a key factor in achieving this. The current branch is written in Kotlin, and converting it from pyGame and Python3 was a difficult task. Luckily, I have co-pilot to help automate my research in finding and implementing adequate parameters for testing and translation.
 
-Here you can find the cat .Jpeg images to use in lower performance-based systems.
+There will be a file upload of .Jpeg files of the cat drawings in question. This will assist in performance on low-performance systems.
